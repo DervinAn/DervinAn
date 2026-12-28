@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Anas Namaoui, Kotlin Multiplatform developer at Qimora. The name printed under a barcode that scans as Anas Namaoui.">
+  <img src="assets/signature-light.svg" width="100%" alt="Anas Namaoui, Kotlin Multiplatform developer at Qimora. The name is written in GitHub contribution squares.">
 </picture>
 
 # Software for schools and repair shops
