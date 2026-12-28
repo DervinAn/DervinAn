@@ -47,3 +47,16 @@ Built with Mohammed at Qimora. My work includes the sync and the QR code that le
 **[KotlinRustBridge](https://github.com/DervinAn/KotlinRustBridge)** is a small Android demo: a Jetpack Compose screen that calls Rust through JNI.
 
 **Also:** Jetpack Compose, Koin, Flutter, Rust through JNI, Git
+
+<br>
+
+## Education and certificates
+
+**Master's in Strategic Management of Information Systems**, in progress<br>
+École Nationale Supérieure de Management (ENSM), Koléa, Algeria
+
+**Bachelor of Computer Science with Honours**, 2023 to 2026<br>
+University of Tahri Mohamed Béchar, Algeria. Thesis: an AI-powered medical diagnosis app built with MVVM architecture.
+
+**Diploma in STEAM Mentorship**, May 2024<br>
+World Learning
